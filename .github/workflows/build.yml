@@ -28,7 +28,7 @@ jobs:
         run: |
           if test ${{ matrix.os }} = macos-latest
           then brew install autoconf automake libtool
-          else sudo apt-get install -y texlive-latex-base doxygen
+          else sudo apt-get install -y texlive-latex-base doxygen pandoc
           fi
       - name: Set up environment
         run: |
@@ -67,5 +67,4 @@ jobs:
           && matrix.debug == 'no'
         run: |
           cd build/autotools
-          make doc
-          make doxygen-doc
+          make website
