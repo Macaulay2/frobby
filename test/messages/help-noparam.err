@@ -23,7 +23,8 @@ You run it by typing `frobby ACTION', where ACTION is one of the following.
 Type 'frobby help ACTION' to get more details on a specific action.
 Note that all input and output is done via the standard streams.
 Type 'frobby help io' for more information on input and output formats.
-See www.broune.com for further information and new versions of Frobby.
+See https://macaulay2.github.io/frobby/ for further information and new
+versions of Frobby.
 
 Frobby is free software and you are welcome to redistribute it under certain
 conditions. Frobby comes with ABSOLUTELY NO WARRANTY. See the GNU General
