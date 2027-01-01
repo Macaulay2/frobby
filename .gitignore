@@ -52,5 +52,6 @@ doc/manual.dvi
 doc/manual.pdf
 doc/manual.toc
 doxygen/
+website/
 frobby-*.tar.gz
 benchLog
